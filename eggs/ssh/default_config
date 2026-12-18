@@ -4,8 +4,12 @@ Host github-elk
   User git
   IdentityFile ~/.ssh/elkowar.pub
 
-Host pve1
+Host dwarf
   HostName 192.168.10.220
+  User root
+
+Host globglo
+  HostName 192.168.10.227
   User root
 
 Host docker
